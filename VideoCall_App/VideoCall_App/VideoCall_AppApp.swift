@@ -1,14 +1,14 @@
 //
-//  audiocallBasicApp.swift
-//  audiocallBasic
+//  VideoCall_AppApp.swift
+//  VideoCall_App
 //
-//  Created by Meghana IOS on 30/11/26.
+//  Created by Meghana IOS on 14/12/26.
 //
 
 import SwiftUI
 
 @main
-struct audiocallBasicApp: App {
+struct VideoCall_AppApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

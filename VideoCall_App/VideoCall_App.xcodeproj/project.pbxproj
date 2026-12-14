@@ -6,48 +6,41 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		01D99BCB30BD420600582C70 /* WebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = 01D99BCA30BD420600582C70 /* WebRTC */; };
-		01D99BDA30BD460500582C70 /* SocketIO in Frameworks */ = {isa = PBXBuildFile; productRef = 01D99BD930BD460500582C70 /* SocketIO */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXFileReference section */
-		01D99BB530BD3F7A00582C70 /* audiocallBasic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = audiocallBasic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0102C69D30CFB58100FE17DD /* VideoCall_App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VideoCall_App.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		01D99BB730BD3F7A00582C70 /* audiocallBasic */ = {
+		0102C69F30CFB58100FE17DD /* VideoCall_App */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = audiocallBasic;
+			path = VideoCall_App;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		01D99BB230BD3F7A00582C70 /* Frameworks */ = {
+		0102C69A30CFB58100FE17DD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				01D99BCB30BD420600582C70 /* WebRTC in Frameworks */,
-				01D99BDA30BD460500582C70 /* SocketIO in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		01D99BAC30BD3F7A00582C70 = {
+		0102C69430CFB58100FE17DD = {
 			isa = PBXGroup;
 			children = (
-				01D99BB730BD3F7A00582C70 /* audiocallBasic */,
-				01D99BB630BD3F7A00582C70 /* Products */,
+				0102C69F30CFB58100FE17DD /* VideoCall_App */,
+				0102C69E30CFB58100FE17DD /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		01D99BB630BD3F7A00582C70 /* Products */ = {
+		0102C69E30CFB58100FE17DD /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				01D99BB530BD3F7A00582C70 /* audiocallBasic.app */,
+				0102C69D30CFB58100FE17DD /* VideoCall_App.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -55,70 +48,64 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		01D99BB430BD3F7A00582C70 /* audiocallBasic */ = {
+		0102C69C30CFB58100FE17DD /* VideoCall_App */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 01D99BC030BD3F7B00582C70 /* Build configuration list for PBXNativeTarget "audiocallBasic" */;
+			buildConfigurationList = 0102C6A830CFB58200FE17DD /* Build configuration list for PBXNativeTarget "VideoCall_App" */;
 			buildPhases = (
-				01D99BB130BD3F7A00582C70 /* Sources */,
-				01D99BB230BD3F7A00582C70 /* Frameworks */,
-				01D99BB330BD3F7A00582C70 /* Resources */,
+				0102C69930CFB58100FE17DD /* Sources */,
+				0102C69A30CFB58100FE17DD /* Frameworks */,
+				0102C69B30CFB58100FE17DD /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				01D99BB730BD3F7A00582C70 /* audiocallBasic */,
+				0102C69F30CFB58100FE17DD /* VideoCall_App */,
 			);
-			name = audiocallBasic;
+			name = VideoCall_App;
 			packageProductDependencies = (
-				01D99BCA30BD420600582C70 /* WebRTC */,
-				01D99BD930BD460500582C70 /* SocketIO */,
 			);
-			productName = audiocallBasic;
-			productReference = 01D99BB530BD3F7A00582C70 /* audiocallBasic.app */;
+			productName = VideoCall_App;
+			productReference = 0102C69D30CFB58100FE17DD /* VideoCall_App.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		01D99BAD30BD3F7A00582C70 /* Project object */ = {
+		0102C69530CFB58100FE17DD /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2660;
 				LastUpgradeCheck = 2660;
 				TargetAttributes = {
-					01D99BB430BD3F7A00582C70 = {
+					0102C69C30CFB58100FE17DD = {
 						CreatedOnToolsVersion = 26.6;
 					};
 				};
 			};
-			buildConfigurationList = 01D99BB030BD3F7A00582C70 /* Build configuration list for PBXProject "audiocallBasic" */;
+			buildConfigurationList = 0102C69830CFB58100FE17DD /* Build configuration list for PBXProject "VideoCall_App" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 01D99BAC30BD3F7A00582C70;
+			mainGroup = 0102C69430CFB58100FE17DD;
 			minimizedProjectReferenceProxies = 1;
-			packageReferences = (
-				01D99BC930BD420600582C70 /* XCRemoteSwiftPackageReference "WebRTC" */,
-				01D99BD830BD460500582C70 /* XCRemoteSwiftPackageReference "socket" */,
-			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 01D99BB630BD3F7A00582C70 /* Products */;
+			productRefGroup = 0102C69E30CFB58100FE17DD /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				01D99BB430BD3F7A00582C70 /* audiocallBasic */,
+				0102C69C30CFB58100FE17DD /* VideoCall_App */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		01D99BB330BD3F7A00582C70 /* Resources */ = {
+		0102C69B30CFB58100FE17DD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -128,7 +115,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		01D99BB130BD3F7A00582C70 /* Sources */ = {
+		0102C69930CFB58100FE17DD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -138,7 +125,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		01D99BBE30BD3F7B00582C70 /* Debug */ = {
+		0102C6A630CFB58200FE17DD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -201,7 +188,7 @@
 			};
 			name = Debug;
 		};
-		01D99BBF30BD3F7B00582C70 /* Release */ = {
+		0102C6A730CFB58200FE17DD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -257,7 +244,7 @@
 			};
 			name = Release;
 		};
-		01D99BC130BD3F7B00582C70 /* Debug */ = {
+		0102C6A930CFB58200FE17DD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -276,7 +263,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = first.meghana1.audiocallBasic;
+				PRODUCT_BUNDLE_IDENTIFIER = "first.meghana1.VideoCall-App";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -288,7 +275,7 @@
 			};
 			name = Debug;
 		};
-		01D99BC230BD3F7B00582C70 /* Release */ = {
+		0102C6AA30CFB58200FE17DD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -307,7 +294,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = first.meghana1.audiocallBasic;
+				PRODUCT_BUNDLE_IDENTIFIER = "first.meghana1.VideoCall-App";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -322,57 +309,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		01D99BB030BD3F7A00582C70 /* Build configuration list for PBXProject "audiocallBasic" */ = {
+		0102C69830CFB58100FE17DD /* Build configuration list for PBXProject "VideoCall_App" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				01D99BBE30BD3F7B00582C70 /* Debug */,
-				01D99BBF30BD3F7B00582C70 /* Release */,
+				0102C6A630CFB58200FE17DD /* Debug */,
+				0102C6A730CFB58200FE17DD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		01D99BC030BD3F7B00582C70 /* Build configuration list for PBXNativeTarget "audiocallBasic" */ = {
+		0102C6A830CFB58200FE17DD /* Build configuration list for PBXNativeTarget "VideoCall_App" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				01D99BC130BD3F7B00582C70 /* Debug */,
-				01D99BC230BD3F7B00582C70 /* Release */,
+				0102C6A930CFB58200FE17DD /* Debug */,
+				0102C6AA30CFB58200FE17DD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		01D99BC930BD420600582C70 /* XCRemoteSwiftPackageReference "WebRTC" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/stasel/WebRTC.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 158.0.0;
-			};
-		};
-		01D99BD830BD460500582C70 /* XCRemoteSwiftPackageReference "socket" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/socketio/socket.io-client-swift";
-			requirement = {
-				branch = master;
-				kind = branch;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		01D99BCA30BD420600582C70 /* WebRTC */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 01D99BC930BD420600582C70 /* XCRemoteSwiftPackageReference "WebRTC" */;
-			productName = WebRTC;
-		};
-		01D99BD930BD460500582C70 /* SocketIO */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 01D99BD830BD460500582C70 /* XCRemoteSwiftPackageReference "socket" */;
-			productName = SocketIO;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 01D99BAD30BD3F7A00582C70 /* Project object */;
+	rootObject = 0102C69530CFB58100FE17DD /* Project object */;
 }
