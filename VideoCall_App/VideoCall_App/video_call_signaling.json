@@ -1,0 +1,100 @@
+"direction": "Phone A -> Server -> Phone B",
+"payload": {
+  "type": "offer",
+  "to": "user2",
+  "sdp": "<OFFER_SDP>"
+},
+"serverForwardedPayload": {
+  "type": "offer",
+  "from": "meghana",
+  "sdp": "<OFFER_SDP>"
+}
+},
+"answer": {
+"direction": "Phone B -> Server -> Phone A",
+"payload": {
+  "type": "answer",
+  "to": "meghana",
+  "sdp": "<ANSWER_SDP>"
+},
+"serverForwardedPayload": {
+  "type": "answer",
+  "from": "user2",
+  "sdp": "<ANSWER_SDP>"
+}
+},
+"candidate": {
+"direction": "Both phones -> Server -> Other phone",
+"payloadFromPhoneA": {
+  "type": "candidate",
+  "to": "user2",
+  "candidate": "<ICE_CANDIDATE_SDP>",
+  "sdpMLineIndex": 0,
+  "sdpMid": "0"
+},
+"payloadFromPhoneB": {
+  "type": "candidate",
+  "to": "meghana",
+  "candidate": "<ICE_CANDIDATE_SDP>",
+  "sdpMLineIndex": 0,
+  "sdpMid": "0"
+},
+"serverForwardedPayloadExample": {
+  "type": "candidate",
+  "from": "meghana",
+  "candidate": "<ICE_CANDIDATE_SDP>",
+  "sdpMLineIndex": 0,
+  "sdpMid": "0"
+}
+},
+"reject": {
+"direction": "Phone B -> Server -> Phone A",
+"payload": {
+  "type": "reject",
+  "to": "meghana"
+},
+"serverForwardedPayload": {
+  "type": "reject",
+  "from": "user2"
+}
+},
+"end": {
+"direction": "Either phone -> Server -> Other phone",
+"payloadFromPhoneA": {
+  "type": "end",
+  "to": "user2"
+},
+"payloadFromPhoneB": {
+  "type": "end",
+  "to": "meghana"
+},
+"serverForwardedPayloadExample": {
+  "type": "end",
+  "from": "meghana"
+}
+},
+"unavailable": {
+"direction": "Server -> Caller",
+"payload": {
+  "type": "unavailable",
+  "from": "user2"
+}
+}
+},
+"required_server_behavior": [
+"Register each connected socket using its user ID.",
+"When a phone sends a message with a 'to' user ID, look up that user's socket ID.",
+"Forward the message to the recipient and include 'from' containing the sender's registered user ID.",
+"Do not forward the sender's 'to' value as the 'from' value.",
+"Use the same message type strings: call, accept, offer, answer, candidate, reject, end, unavailable.",
+"For the incoming call event, Phone B must receive type='call' and from='<callerUserId>'."
+],
+"important_notes": [
+"This file documents JSON payload shapes; it is not a complete Node.js server or Swift implementation.",
+"Socket.IO event names and payload keys must match the actual CallSocketService.swift and server.js implementation.",
+"The current VideoCallManager.swift sends signaling messages as a dictionary through socketService.send(message), with type and to fields.",
+"The current VideoCallManager.swift expects incoming messages to contain type and from.",
+"The current VideoCallManager.swift starts the offer only after receiving an accept message.",
+"The current VideoCallManager.swift sends an initial call message without an SDP offer; the offer is created after acceptance."
+]
+}

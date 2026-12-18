@@ -445,7 +445,7 @@ extension AudioCallManager {
         speaker: Bool = false,
         duration: TimeInterval = 155
     ) -> AudioCallManager {
-        let service = CallSocketService(serverURL: "http://localhost:3000", userId: "preview")!
+        let service = CallSocketService(serverURL: "https://friday-everyday-effective.ngrok-free.dev/", userId: "preview")!
         let manager = AudioCallManager(socketService: service)
         manager.state = state
         manager.remoteName = name
